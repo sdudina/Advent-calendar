@@ -1,42 +1,162 @@
 const questions = {
-  1: {question: "An arithmetic sequence starts at 3 and increases by 2 each time. Find the sum of its first 10 terms.a1=3,d=2,S10=?"
+  1: {question: "An arithmetic sequence starts at 3 and increases by 2 each time. Find the sum of its first 10 terms.a1=3,d=2,S10=?",
     choices:["A", "B", "C", "D"],
     correctAnswer: "C",
-    solution:
+    solution: ""
 
 
-  }
-  2: {question: "What is C(6, 2), the number of ways to choose 2 objects from 6?"
+  },
+  2: {question: "Let the universal set U = {1, 2, 3, 4, 5}, A = {1, 2, 3}, and B = {2, 4}. What is (complement_U A) union B? ",
+    choices:["A.{2, 4, 5}", "B.{4, 5}", "C.{2, 3, 4, 5}", "D.{1, 2, 4}"],
+    correctAnswer: "A",
+    solution: "complement_U A = U \ A = {4, 5}. Then ({4, 5}) union B = {4, 5} union {2, 4} = {2, 4, 5}."
+
+
+  },
+  3: {question: "If sin(pi/6 + alpha) = 1/3, what is cos(pi/3 - alpha)?",
+    choices:[ "A.1/3", "B.-1/3", "C.2sqrt(2)/3", "D.-2sqrt(2)/3" ],
+    correctAnswer: "A",
+    solution: "Note pi/3 - alpha = pi/2 - (pi/6 + alpha). Using cos(pi/2 - x) = sin x, cos(pi/3 - alpha) = sin(pi/6 + alpha) = 1/3."
+  },
+  4: {question: "The complex number z satisfies z(1 + i) = 2i. What is z?",
+    choices:["A. 1 - i ", "B. 1 + i", "C. -1 + i", "D. 2 + 2i"],
+    correctAnswer: "B",
+    solution: " z = 2i/(1 + i). Multiply numerator and denominator by the conjugate 1 - i: z = 2i(1 - i)/[(1 + i)(1 - i)] = (2i + 2)/2 = 1 + i."
+  },
+  5: {question: "jojo",
     choices:["A", "B", "C", "D"],
-    correctAnswer: "C",
-    solution:
-
-
-  }
-  3: {question:
-    choices:{["A", "B", "C", "D"]}
-    correctAnswer: {}
-    solution:
-
-
-  }
-  4: {question:
-    choices:{}
-    correctAnswer: {}
-    solution:
-
-
-  }
-
-5: {question:
-    choices:{["A", "B", "C", "D"]}
-    correctAnswer: {}
-    solution:
-
-
-  }
-  6: {question:
-    choices:{["A", "B", "C", "D"]}
-    correctAnswer: {}
-    solution:
-  }
+    correctAnswer: "",
+    solution: ""
+  },
+  6: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: ""
+  },
+  7: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  8: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  9: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  10: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  11: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  12: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  13: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  14: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  
+  15: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  16: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  17: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  18: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  19: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  20: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  21: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  22: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  23: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  24: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  25: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  26: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  },
+  27: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  28: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  29: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  30: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+  31: {question: "jojo",
+    choices:["A", "B", "C", "D"],
+    correctAnswer: "",
+    solution: "",
+  },
+}
