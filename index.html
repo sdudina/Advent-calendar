@@ -14,18 +14,8 @@ table, td, th {
 }
 .popup {
   position: fixed;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  z-index: 1000%;
-  width: 90%;
-  max-width: 500px;
-  padding: 15px;
-  background-color: #0B192C;
-  color: #B5892E;
-  border: 2px solid #B5892E;
-  border-radius: 12px;
-  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.7)
+  
+  
 }
   .popup .popuptext {
   visibility: hidden;
@@ -44,17 +34,16 @@ table, td, th {
   }
   .popup .show {
   visibility: visible;
-  -webkit-animation: fadeIn 1s;
-  animation: fadeIn 1s;
+  -webkit-animation: reveal;
+  animation: reveal 0.6s ease-out;
 }
-
-
-  display: inline-block;
-  cursor: pointer;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
-  user-select: none;}
+@keyframes reveal {
+  0% {opacity: 0;
+    transform: translate(-50%, -50%) perspective(900px) rotateY(180deg) scale(0.7);}
+  70% {opacity: 1;
+    transform: translate(-50%, -50%) perspective(900px) rotateY(-10deg) scale(1.03);}
+  100% {transform: translate(-50%, -50%) perspective(900px) rotateY(0deg) scale(0.7); box-shadow: 0 0 15px rgba(181, 137, 46, 0.5);}
+  }
 table{
   border-collapse: collapse;
   table-layout: fixed;
@@ -68,68 +57,7 @@ table{
     align-items: center;
 
 }
-</style>
-</head>
-<body>
-  <table center> 
-  <tr>
-    <th class="blue">Monday</th>
-    <th class="blue">Tuesday</th>
-    <th class="blue">Wednesday</th>
-    <th class="blue">Thursday</th>
-    <th class="blue">Friday</th>
-    <th class="blue">Saturday</th>
-    <th class="blue">Sunday</th>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td><button type="button" onclick="openDay(1)">1</button></td>
-    <td><button type="button" onclick="openDay(2)">2</button></td>
-    <td><button type="button" onclick="openDay(3)">3</button></td>
-    <td><button type="button" onclick="openDay(4)">4</button></td>
-    <td><button type="button" onclick="openDay(5)">5</button></td>
-  </tr>
-  <tr>
-    <td><button type="button" onclick="openDay(7)">7</button></td>
-    <td><button type="button" onclick="openDay(8)">8</button></td>
-    <td><button type="button" onclick="openDay(9)">9</button></td>
-    <td><button type="button" onclick="openDay(10)">10</button></td>
-    <td><button type="button" onclick="openDay(11)">11</button></td>
-    <td><button type="button" onclick="openDay(12)">12</button></td>
-    <td><button type="button" onclick="openDay(13)">13</button></td>
-
-  </tr>
-  <tr>
-    <td><button type="button" onclick="openDay(14)">14</button></td>
-    <td><button type="button" onclick="openDay(15)">15</button></td>
-    <td><button type="button" onclick="openDay(16)">16</button></td>
-    <td><button type="button" onclick="openDay(17)">17</button></td>
-    <td><button type="button" onclick="openDay(18)">18</button></td>
-    <td><button type="button" onclick="openDay(19)">19</button></td>
-    <td><button type="button" onclick="openDay(20)">20</button></td>
-
-    </tr>
-    <tr>
-    <td><button type="button" onclick="openDay(21)">21</button></td>
-    <td><button type="button" onclick="openDay(22)">22</button></td>
-    <td><button type="button" onclick="openDay(23)">23</button></td>
-    <td><button type="button" onclick="openDay(24)">24</button></td>
-    <td><button type="button" onclick="openDay(25)">25</button></td>
-    <td><button type="button" onclick="openDay(26)">26</button></td>
-    <td><button type="button" onclick="openDay(27)">27</button></td>
-    </tr>
-    <tr>
-    <td><button type="button" onclick="openDay(28)">28</button></td>
-    <td><button type="button" onclick="openDay(29)">29</button></td>
-    <td><button type="button" onclick="openDay(30)">30</button></td>   
-    <td><button type="button" onclick="openDay(31)">31</button></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    </tr>
-  <style>
-    table, th, td {
+ table, th, td {
  border: 8px solid white;
   border-collapse: collapse;
 }
@@ -152,7 +80,7 @@ th,td{
   color: inherit;
   font: inherit;
   cursor: pointer;
-
+  }
 .blue{
   background-color: #0B192C;
   color: #B5892E ;
@@ -169,6 +97,7 @@ th,td{
 
 }
 body {
+  background-color: #001D3D;
     margin: 0;
     min-height: 100vh;
     display: flex;
@@ -186,7 +115,87 @@ body {
     border-radius: 8px;
     cursor: pointer;
     transition: transform 0.2s;}
-  </style>
+</style>
+</head>
+<body>
+  <h1 background-color: #001D3D; color: #B5892E;">Advent calendar</h1>
+  <table>
+  
+  <tr>
+    <th class="blue">Monday</th>
+    <th class="blue">Tuesday</th>
+    <th class="blue">Wednesday</th>
+    <th class="blue">Thursday</th>
+    <th class="blue">Friday</th>
+    <th class="blue">Saturday</th>
+    <th class="blue">Sunday</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td><button type="button" onclick="openDay(1)">1</button></td>
+    <td><button type="button" onclick="openDay(2)">2</button></td>
+    <td><button type="button" onclick="openDay(3)">3</button></td>
+    <td><button type="button" onclick="openDay(4)">4</button></td>
+    <td><button type="button" onclick="openDay(5)">5</button></td>
+  </tr>
+  <tr>
+    <td><button type="button" onclick="openDay(6)">6</button></td>
+    <td><button type="button" onclick="openDay(7)">7</button></td>
+    <td><button type="button" onclick="openDay(8)">8</button></td>
+    <td><button type="button" onclick="openDay(9)">9</button></td>
+    <td><button type="button" onclick="openDay(10)">10</button></td>
+    <td><button type="button" onclick="openDay(11)">11</button></td>
+    <td><button type="button" onclick="openDay(12)">12</button></td>
+    
+  </tr>
+  <tr>
+    <td><button type="button" onclick="openDay(13)">13</button></td>
+
+    <td><button type="button" onclick="openDay(14)">14</button></td>
+    <td><button type="button" onclick="openDay(15)">15</button></td>
+    <td><button type="button" onclick="openDay(16)">16</button></td>
+    <td><button type="button" onclick="openDay(17)">17</button></td>
+    <td><button type="button" onclick="openDay(18)">18</button></td>
+    <td><button type="button" onclick="openDay(19)">19</button></td>
+    
+    </tr>
+    <tr>
+      <td><button type="button" onclick="openDay(20)">20</button></td>
+
+    <td><button type="button" onclick="openDay(21)">21</button></td>
+    <td><button type="button" onclick="openDay(22)">22</button></td>
+    <td><button type="button" onclick="openDay(23)">23</button></td>
+    <td><button type="button" onclick="openDay(24)">24</button></td>
+    <td><button type="button" onclick="openDay(25)">25</button></td>
+    <td><button type="button" onclick="openDay(26)">26</button></td>
+
+    </tr>
+    <tr>
+    <td><button type="button" onclick="openDay(27)">27</button></td>
+    <td><button type="button" onclick="openDay(28)">28</button></td>
+    <td><button type="button" onclick="openDay(29)">29</button></td>
+    <td><button type="button" onclick="openDay(30)">30</button></td>   
+    <td><button type="button" onclick="openDay(31)">31</button></td>
+    <td></td>
+    <td></td>
+    
+    </tr>
+   
+  
 </table>
+<div class="popup">
+    <div class="popuptext" id="myPopup">
+      <h2 id="popup-title"></h2>
+      <p id="popup-question"></p>
+      <input type="text" id="user-answer" placeholder="Type answer">
+      <button type="button" onclick="checkAnswer()">Check</button>
+      <p id="feedback"></p>
+       <div id="reward-box" style="display: none;"></div>
+       <br>
+       <button type="button" onclick="closePopup()">Close</button>
+       
+      </div>
+      </div>
 </body>
 </html>
